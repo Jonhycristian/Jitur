@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jitur Agência de Turismo | Exclusividade</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="img/logo-redonda.png" type="image/png">
+
+    <!-- Meta Tags para Compartilhamento -->
+    <meta property="og:title" content="Jitur Agência de Turismo">
+    <meta property="og:description" content="Planeje sua próxima viagem com exclusividade. Escolha seu consultor!">
+    <meta property="og:image" content="https://jiturturismo.netlify.app/img/logo.jpg">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="800">
+    <meta property="og:url" content="https://jiturturismo.netlify.app">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+        
+        body { font-family: 'Montserrat', sans-serif; margin: 0; overflow: hidden; background-color: #000; }
+        
+        .video-bg { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: -1; }
+        .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4); z-index: -1; }
+        
+        /* Glassmorphism Premium */
+        .glass-panel { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        
+        /* Ocultar barra de rolagem de forma elegante */
+        .hide-scroll::-webkit-scrollbar { width: 0px; background: transparent; }
+        .hide-scroll { scrollbar-width: none; -ms-overflow-style: none; }
+        
+        /* Animações suaves */
+        .card:hover { transform: translateY(-4px); box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.3); transition: all 0.3s ease; }
+        .insta-btn:hover { transform: translateY(-2px) scale(1.02); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-3 md:p-8">
+
+    <!-- Vídeo Mobile -->
+    <video autoplay muted loop playsinline class="video-bg block md:hidden">
+        <source src="img/fundo.mp4" type="video/mp4">
+    </video>
+
+    <!-- Vídeo PC -->
+    <video autoplay muted loop playsinline class="video-bg hidden md:block">
+        <source src="img/fundopc.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <!-- Container Responsivo -->
+    <div class="max-w-4xl w-full glass-panel rounded-3xl md:rounded-[2.5rem] shadow-2xl p-4 md:p-10 border border-white/20 max-h-[95vh] overflow-y-auto hide-scroll flex flex-col justify-center">
+        
+        <!-- Header -->
+        <div class="text-center mb-4 md:mb-10">
+            <div class="inline-block p-0.5 md:p-1 bg-white/10 backdrop-blur-md rounded-full mb-2 md:mb-4 shadow-lg border border-white/30">
+                <img src="img/logo.jpg" alt="Logo Jitur" class="w-12 h-12 md:w-24 md:h-24 rounded-full object-cover border-2 border-white">
+            </div>
+            <h1 class="text-xl md:text-4xl font-extrabold text-white uppercase tracking-widest drop-shadow-md leading-tight">Jitur Turismo</h1>
+            <p class="text-gray-200 text-[10px] md:text-base mt-1 font-semibold drop-shadow-md">Atendimento Exclusivo e Personalizado</p>
+        </div>
+
+        <!-- Grid de Especialistas -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 md:gap-6 mb-4 md:mb-8">
+            
+            <!-- Consultor 1 (Agora o card inteiro é um link '<a>') -->
+            <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Jitur%20e%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20para%20planejar%20minha%20pr%C3%B3xima%20viagem." class="card group bg-white/95 rounded-[1rem] md:rounded-[2rem] p-2.5 md:p-6 flex flex-row md:flex-col items-center justify-between md:justify-center text-left md:text-center shadow-lg border border-gray-100 cursor-pointer block">
+                <div class="flex-shrink-0 w-10 h-10 md:w-24 md:h-24 rounded-full p-0.5 md:p-1 bg-gradient-to-tr from-amber-400 via-yellow-500 to-amber-600 md:mb-4 shadow-sm">
+                    <img src="img/foto-joao.jpg" alt="João Mendes" onerror="this.src='https://ui-avatars.com/api/?name=Joao+Mendes&background=f8fafc&color=0f172a'" class="w-full h-full rounded-full object-cover border-2 md:border-4 border-white bg-white">
+                </div>
+                <div class="flex-grow ml-3 md:ml-0 overflow-hidden">
+                    <h2 class="font-extrabold text-slate-900 text-sm md:text-xl truncate group-hover:text-amber-600 transition-colors">João Mendes</h2>
+                    <p class="text-[9px] md:text-[11px] text-amber-600 font-bold uppercase tracking-widest md:mb-6">Consultor Premium</p>
+                </div>
+                <div class="flex-shrink-0 flex items-center justify-center gap-1.5 bg-slate-900 text-white py-1.5 px-3 md:py-3.5 md:w-full text-[10px] md:text-sm font-bold rounded-full group-hover:bg-slate-800 transition shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="md:w-5 md:h-5" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+                    Chamar
+                </div>
+            </a>
+
+            <!-- Consultor 2 -->
+            <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Jitur%20e%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20para%20planejar%20minha%20pr%C3%B3xima%20viagem." class="card group bg-white/95 rounded-[1rem] md:rounded-[2rem] p-2.5 md:p-6 flex flex-row md:flex-col items-center justify-between md:justify-center text-left md:text-center shadow-lg border border-gray-100 cursor-pointer block">
+                <div class="flex-shrink-0 w-10 h-10 md:w-24 md:h-24 rounded-full p-0.5 md:p-1 bg-gradient-to-tr from-amber-400 via-yellow-500 to-amber-600 md:mb-4 shadow-sm">
+                    <img src="img/foto-marina.jpg" alt="Marina Silva" onerror="this.src='https://ui-avatars.com/api/?name=Marina+Silva&background=f8fafc&color=0f172a'" class="w-full h-full rounded-full object-cover border-2 md:border-4 border-white bg-white">
+                </div>
+                <div class="flex-grow ml-3 md:ml-0 overflow-hidden">
+                    <h2 class="font-extrabold text-slate-900 text-sm md:text-xl truncate group-hover:text-amber-600 transition-colors">Marina Silva</h2>
+                    <p class="text-[9px] md:text-[11px] text-amber-600 font-bold uppercase tracking-widest md:mb-6">Consultora Premium</p>
+                </div>
+                <div class="flex-shrink-0 flex items-center justify-center gap-1.5 bg-slate-900 text-white py-1.5 px-3 md:py-3.5 md:w-full text-[10px] md:text-sm font-bold rounded-full group-hover:bg-slate-800 transition shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="md:w-5 md:h-5" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+                    Chamar
+                </div>
+            </a>
+            
+            <!-- Consultor 3 -->
+            <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Jitur%20e%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20para%20planejar%20minha%20pr%C3%B3xima%20viagem." class="card group bg-white/95 rounded-[1rem] md:rounded-[2rem] p-2.5 md:p-6 flex flex-row md:flex-col items-center justify-between md:justify-center text-left md:text-center shadow-lg border border-gray-100 cursor-pointer block">
+                <div class="flex-shrink-0 w-10 h-10 md:w-24 md:h-24 rounded-full p-0.5 md:p-1 bg-gradient-to-tr from-amber-400 via-yellow-500 to-amber-600 md:mb-4 shadow-sm">
+                    <img src="img/foto-pedro.jpg" alt="Pedro Rocha" onerror="this.src='https://ui-avatars.com/api/?name=Pedro+Rocha&background=f8fafc&color=0f172a'" class="w-full h-full rounded-full object-cover border-2 md:border-4 border-white bg-white">
+                </div>
+                <div class="flex-grow ml-3 md:ml-0 overflow-hidden">
+                    <h2 class="font-extrabold text-slate-900 text-sm md:text-xl truncate group-hover:text-amber-600 transition-colors">Pedro Rocha</h2>
+                    <p class="text-[9px] md:text-[11px] text-amber-600 font-bold uppercase tracking-widest md:mb-6">Consultor Premium</p>
+                </div>
+                <div class="flex-shrink-0 flex items-center justify-center gap-1.5 bg-slate-900 text-white py-1.5 px-3 md:py-3.5 md:w-full text-[10px] md:text-sm font-bold rounded-full group-hover:bg-slate-800 transition shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="md:w-5 md:h-5" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+                    Chamar
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Botão Instagram -->
+        <div class="flex justify-center mt-1">
+            <a href="https://www.instagram.com/jitur_ro/" target="_blank" rel="noopener noreferrer" class="insta-btn flex items-center gap-2 px-5 py-2 md:px-8 md:py-3.5 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-full text-white text-xs md:text-sm font-bold shadow-[0_4px_15px_rgba(253,29,29,0.3)]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="md:w-5 md:h-5">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                Siga @jitur_ro
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
